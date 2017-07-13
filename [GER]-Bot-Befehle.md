@@ -16,11 +16,11 @@ Vorabinformationen: Eckige Klammern [] symbolisieren einen Übergabeparameter. D
 |!addevent [Titel] [Dauer in Stunden]|Ab Kommandeur|Fügt ein jetzt stattfindendes Event für deinen momentanen Channel zu. Gib ihm einen Titel und eine Dauer von 1-4h. Du kannst nur ein Event aktiv haben.|
 |!delevent [ID]|Ab Kommandeur|Bricht dein Event mit der angegebenen ID ab.|
 |Channel-Befehle||Befehle zur Erstellung oder Verwaltung von Event-Channels. Wird ein Channel vom Nutzer im Channel-Baum der Event-Channel erstellt, werden die Berechtigungen automatisch auf folgende Werte gestellt:
-||Betreten: 10|
-||Abonnieren: 7|
-||Beschreibung sehen: 10|
-||Ändern: 0|
-||Löschen: 60|
+|||Betreten: 10|
+|||Abonnieren: 7|
+|||Beschreibung sehen: 10|
+|||Ändern: 0|
+|||Löschen: 60|
 |!createchannel [Channel name]|Ab Kommandeur|Erstellt einen Channel im Channel-Baum der Event-Channel mit dem übergebenen Channel-Namen.|
 |!setupchannel|Ab Kommandeur|Richtet deinen aktuellen Channel mit den Event-Channel spezifischen Berechtigungen.|
 |!setrec|Ab Kommandeur|Setzt dem aktuellen Channel das Aufnahme-Symbol.|
