@@ -29,7 +29,8 @@ Vorabinformationen: Eckige Klammern [] symbolisieren einen Übergabeparameter. D
 |!joinguild [Gilden ID] [API-Key]|Ab Verifiziert|Tritt der Server-Gruppe der Gilde mit der angegebenen ID bei, sofern der API-Key bestätigt, dass du ein Mitglied bist.|
 |!leaveguild|Mitglied einer GildenGruppe|Verlässt die Server-Gruppe deiner Gilde.|
 |!listmember|Diplomat (Muss Gildenleiter sein)|Listet alle Member der Gilde auf, die in der Server-Gruppe sind.|
-|!addmember [Name]|Diplomat (Muss Gildenleiter sein)|Fügt den TS-User mit *Name* zur Gilde hinzu.|
+|!addmember [Name] [(IsLeader)]|Diplomat (Muss Gildenleiter sein)|Fügt den TS-User mit *Name* zur Gilde hinzu. Ist IsLeader = 1 wird er als Gildenleiter eingefügt.|
+|!addmembers [Name1] [Name2]...|Diplomat (Muss Gildenleiter sein)|Fügt mehrere TS-User zur Gilde hinzu.|
 |!addleader [Mitglied ID]|Diplomat (Muss Gildenleiter sein)|Ernennt das Mitglied mit der angegebenen ID zum Gildenleiter deiner Server-Gruppe.|
 |!kickmember [Mitglied-ID]|Diplomat (Muss Gildenleiter sein)|Entfernt das Mitglied mit der angegebenen ID aus deiner Server-Gruppe.|
 |!addguild [API-Key] [GuildName]|TS-Team|Erstellt eine Gilden-Gruppe für die übergebene Gilde. Muss durch den API-Key des Gilden-Leiters verifiziert werden. WICHITG!! Das Tag der Gilde wird zum Namen der Server-Gruppe, da Duplikate vom TeamSpeak nicht unterstütz werden, dürfen keine Gilden mit gleichen Tags hinzugefügt werden. Für diesen Randfall muss noch eine Regelung gefunden werden.|
